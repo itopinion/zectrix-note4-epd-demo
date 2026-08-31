@@ -31,7 +31,7 @@ Es8311AudioCodec::Es8311AudioCodec(void* i2c_master_handle, i2c_port_t i2c_port,
 
     // Output
     audio_codec_i2c_cfg_t i2c_cfg = {
-        .port = i2c_port,
+        .port = static_cast<uint8_t>(i2c_port),
         .addr = es8311_addr,
         .bus_handle = i2c_master_handle,
     };
